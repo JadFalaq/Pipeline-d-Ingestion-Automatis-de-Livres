@@ -1,0 +1,10 @@
+﻿venv/
+__pycache__/
+*.pyc
+.env
+models_cache/
+hf_models/
+data/books/
+data/outputs/
+logs/
+.DS_Store

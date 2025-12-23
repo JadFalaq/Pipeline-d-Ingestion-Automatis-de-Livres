@@ -1,0 +1,33 @@
+# Core ML framework
+flask==2.3.3
+torch>=2.0.0
+transformers==4.35.2
+accelerate==0.24.1
+sentencepiece==0.1.99
+protobuf==3.20.3
+
+# Basic ML utilities
+numpy>=1.24.0
+scipy>=1.10.0
+tqdm>=4.65.0
+requests>=2.31.0
+
+# Text processing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Translation (simplified)
+gtts>=2.4.0
+
+# Audio processing (minimal)
+soundfile>=0.12.0
+
+# Optional: Install these separately if needed
+# datasets>=2.12.0
+# evaluate>=0.4.0
+# argostranslate>=1.9.0
+# TTS>=0.15.0
+# nltk>=3.8
+# spacy>=3.6.0
+# librosa>=0.10.0
+# pydub>=0.25.0
